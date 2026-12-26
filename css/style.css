@@ -46,7 +46,7 @@ figcaption{font-size:14px;line-height:1.4;color:var(--soft);padding-top:8px}
 .intro .wrap{display:grid;grid-template-columns:300px minmax(0,1fr);gap:clamp(28px,5vw,72px);align-items:start}
 .face{width:300px;border:8px solid var(--deep);margin:-110px 0 0 -8px;position:relative;z-index:1}
 .intro .words{padding-top:36px}
-.role{color:#c9d6dc;margin:10px 0 20px}
+.intro .lead{margin-top:16px}
 .lead{font-size:clamp(19px,1.9vw,23px);line-height:1.5;max-width:42em}
 .links{display:flex;flex-wrap:wrap;gap:4px 26px}
 .links a{color:#fff;padding:8px 0}
