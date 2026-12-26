@@ -2,7 +2,9 @@
 title: Contact
 subtitle: Get in touch
 description: Contact Lourdes Vera, assistant professor at the University at Buffalo, by email or at 406 Park Hall.
-featured_image: /images/demo/home.jpg
+photo: deer-elevator
+photo_width: 1440
+photo_alt: "A deer standing on a green hill in front of a grain elevator"
 ---
 
 **Email:** [lavera@buffalo.edu](mailto:lavera@buffalo.edu)

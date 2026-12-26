@@ -3,8 +3,12 @@ title: About
 seo_title: About Lourdes Vera | University at Buffalo
 subtitle: Environmental sociologist and civic scientist
 description: Biography of Lourdes Vera, assistant professor of sociology and environment and sustainability at the University at Buffalo, with education, awards, and profiles.
-featured_image: /images/demo/home.jpg
+photo: peace-bridge
+photo_width: 1920
+photo_alt: "The arches of the Peace Bridge over blue water"
 ---
+
+<figure class="portrait"><img src="/images/photos/lourdes-vera-800.jpg" alt="Lourdes Vera in an office at the University at Buffalo" width="800" height="800"><figcaption>Photo: Douglas Levere, University at Buffalo</figcaption></figure>
 
 Lourdes Vera is an Assistant Professor in the Department of Sociology and Criminology and the Department of Environment and Sustainability at the University at Buffalo. An environmental sociologist and civic scientist, Vera works with communities living near oil and gas development to monitor their air for contaminants, and with residents and community organizations in Buffalo to test soil for lead and other heavy metals.
 

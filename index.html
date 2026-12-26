@@ -3,46 +3,108 @@ layout: default
 title: Home
 seo_title: Lourdes Vera | Environmental Sociologist, University at Buffalo
 description: Lourdes Vera is an environmental sociologist and assistant professor at the University at Buffalo studying environmental data justice, community science, and oil and gas.
-featured_image: /images/demo/home.jpg
 ---
-
-<section class="hero">
-
-	<div class="hero__image" style="background-image: url({{ page.featured_image | relative_url }})">
-		<div class="hero__overlay"></div>
-	</div>
-
+<figure class="photo hero">
+	{% include photo.html name="concrete-central" big="1920" alt="The abandoned Concrete Central grain elevator in Buffalo, rising behind trees and tall dry grass" %}
+</figure>
+<section class="intro">
 	<div class="wrap">
-
-		<h1>Lourdes Vera</h1>
-		<p>Assistant Professor of Sociology and Environment and Sustainability at the University at Buffalo</p>
-		<p>Committed to hands-on and community-based research at the intersection of environmental data justice, social movements, critical race theory, and civic science</p>
-
-		{% include socials.html %}
-
+		<img class="face" src="{{ '/images/photos/lourdes-vera-800.jpg' | relative_url }}" alt="Lourdes Vera" width="800" height="800">
+		<div class="words">
+			<h1>Lourdes Vera</h1>
+			<p class="role">Assistant Professor of Sociology and Environment and Sustainability at the University at Buffalo</p>
+			<p class="lead">I work with people living on polluted land or breathing in polluted air to ask a simple question: who gets to measure the environment, and who gets believed? My research follows that question from the air over Texas oilfields to the soil of post-industrial Buffalo, and works to put data about the environment back in community hands.</p>
+			<div class="links"><a href="mailto:lavera@buffalo.edu">Email</a><a href="https://scholar.google.com/citations?user=aBGLAAYAAAAJ">Google Scholar</a><a href="https://orcid.org/0000-0002-5390-6397">ORCID</a><a href="https://www.linkedin.com/in/lourdesavera/">LinkedIn</a></div>
+		</div>
 	</div>
 </section>
 
-<section class="single home-intro">
-
-	<div class="wrap">
-
-		<article class="single-post">
-
-			<p>I am an environmental sociologist and civic scientist at the University at Buffalo. I work with communities to document pollution and to ask who gets to decide what counts as evidence of harm: air monitoring beside oil and gas wells in Texas, soil testing for lead on Buffalo’s East Side, and the public environmental data that disappears when governments change.</p>
-
-			<h2>Explore</h2>
-
-			<ul>
-				<li><a href="{{ '/research' | relative_url }}">Research</a>: environmental data justice, community air and soil monitoring, and fracking disclosure</li>
-				<li><a href="{{ '/publications' | relative_url }}">Publications</a>: journal articles, chapters, and essays, with links</li>
-				<li><a href="{{ '/teaching' | relative_url }}">Teaching</a>: courses at the University at Buffalo</li>
-				<li><a href="{{ '/media' | relative_url }}">Media</a>: interviews, public writing, and talks</li>
-				<li><a href="{{ '/about' | relative_url }}">About</a>: short biography, education, and awards</li>
-			</ul>
-
-		</article>
-
+<section class="band"><div class="wrap">
+	<div class="head">
+		<h2>Research</h2>
+		<p>I am an environmental sociologist and civic scientist at the University at Buffalo. I work with communities to document pollution and to ask who gets to decide what counts as evidence of harm: air monitoring beside oil and gas wells in Texas, soil testing for lead on Buffalo’s East Side, and the public environmental data that disappears when governments change.</p>
 	</div>
+	<ul class="areas">
+		<li><svg aria-hidden="true" viewBox="0 0 40 40"><path d="M20,6.4 L19.6,32.8" stroke-width="2.1"/><path d="M7.6,10.6 L32.3,9.1" stroke-width="2.1"/><path d="M7.8,10.8 C4.9,16.3 4.7,19.6 8.7,20.8 C12.8,19.9 13.1,16.6 10,10.9" stroke-width="1.9"/><path d="M32.1,9.3 C29,15 28.9,18.3 33,19.3 C37,18.2 37.1,15 33.9,9.5" stroke-width="1.9"/><path d="M13.6,33.2 L26.6,32.6" stroke-width="2.1"/></svg>Environmental Data Justice</li>
+		<li><svg aria-hidden="true" viewBox="0 0 40 40"><path d="M14.2,17.3 C17.6,13.6 21.9,13.8 24.6,17.6 C27.1,21.3 25.9,25.4 21.4,26.3 C16.8,27.1 12.6,24.3 12.7,20.3 C12.7,18.9 13.2,18.1 14.2,17.3 Z" stroke-width="1.9"/><path d="M23.6,10.8 C26.6,9.6 29.3,10.6 30.4,13.4 C31.4,16.1 29.8,18.7 26.9,19 C24,19.2 21.9,17.1 22.5,14.5 C22.8,13.2 23,12 23.6,10.8 Z" stroke-width="1.9"/><path d="M9.4,10.2 C12.2,8.7 15,9.5 16.2,12.1 C17.4,14.6 16,17.4 13.1,17.9 C10.2,18.3 8,16.4 8.4,13.8 C8.6,12.5 8.8,11.3 9.4,10.2 Z" stroke-width="1.9"/><path d="M13.4,17.6 L18.5,20.1 M23.7,17.9 L20.1,20.2" stroke-width="1.5"/></svg>Community-Centered Science</li>
+		<li><svg aria-hidden="true" viewBox="0 0 40 40"><path d="M20.3,4.6 C15.1,13.4 9.4,19.8 10.1,26.6 C10.7,33.1 15.8,36.7 20.1,36.6 C24.5,36.5 29.7,32.9 30.1,26.5 C30.5,19.9 25.2,13.9 20.3,4.6 Z" stroke-width="2.1"/><path d="M16.7,25.8 C16.3,29 18,31.2 20.6,31.1" stroke-width="1.6"/></svg>Extraction and its Afterlives</li>
+	</ul>
+	<ul class="cards">
+			<li><a href="{{ '/research#soil' | relative_url }}">
+				<img src="{{ '/images/photos/deer-lane-1000.jpg' | relative_url }}" alt="Two deer crossing a dirt lane through an overgrown lot" loading="lazy">
+				<h3>Lead in Buffalo’s soil</h3>
+				<p>Testing residential soil with community partners on Buffalo’s East Side.</p>
+			</a></li>
+			<li><a href="{{ '/research#air-monitoring' | relative_url }}">
+				<img src="{{ '/images/photos/air-sampler-1000.jpg' | relative_url }}" alt="Air sampler shelter on a pole" loading="lazy">
+				<h3>Air monitoring near oil and gas</h3>
+				<p>Low-cost tools for residents of the Eagle Ford Shale in Texas.</p>
+			</a></li>
+			<li><a href="{{ '/research#fracking' | relative_url }}">
+				<img src="{{ '/images/photos/pump-jack-1000.jpg' | relative_url }}" alt="Oil pump jack in a dry field" loading="lazy">
+				<h3>Fracking chemicals and disclosure</h3>
+				<p>What companies report, and what they withhold as trade secrets.</p>
+			</a></li>
+			<li><a href="{{ '/research#data-justice' | relative_url }}">
+				<img src="{{ '/images/photos/gas-meter-1000.jpg' | relative_url }}" alt="Handheld gas analyzer showing a reading" loading="lazy">
+				<h3>Environmental data justice</h3>
+				<p>Who collects environmental data, who controls it, and whose interests it serves.</p>
+			</a></li>
+	</ul>
+</div></section>
 
-</section>
+<div class="mosaic">
+	<img src="{{ '/images/photos/pink-pond-900.jpg' | relative_url }}" alt="A pink sunset reflected in a pond" loading="lazy">
+	<img src="{{ '/images/photos/frog-900.jpg' | relative_url }}" alt="A frog among duckweed" loading="lazy">
+	<img src="{{ '/images/photos/gas-flare-900.jpg' | relative_url }}" alt="A gas flare burning behind a stop sign on a dirt road in Texas" loading="lazy">
+	<img src="{{ '/images/photos/gulls-900.jpg' | relative_url }}" alt="Two gulls on a rocky shore" loading="lazy">
+	<img src="{{ '/images/photos/spiderwort-900.jpg' | relative_url }}" alt="A purple spiderwort flower" loading="lazy">
+</div>
+
+<section class="band"><div class="wrap split">
+	<div><h2>Recent publications</h2></div>
+	<div>
+		<ul class="list">
+			<li><strong><a href="https://doi.org/10.1177/01622439261496981">Environmental data justice futures: Remaking the right to know to center collective care and good relations in North America</a></strong><span>Jessica Varner and Lourdes Vera. <em>Science, Technology, &amp; Human Values</em>, 2026</span></li>
+			<li><strong><a href="https://doi.org/10.1038/s44358-025-00126-w">Environmental data justice is key for developing more effective area-based conservation approaches</a></strong><span>Jenny E. Goldstein, Dan Brockington, Chris Sandbrook, et al., including Lourdes Vera. <em>Nature Reviews Biodiversity</em>, 2026</span></li>
+			<li><strong><a href="https://doi.org/10.1177/01622439251356930">Infrastructuring care: Co-designing computational notebooks for environmental data justice</a></strong><span>Alejandro Alvarado Rojas, Lourdes Vera (equal authorship), et al. <em>Science, Technology, &amp; Human Values</em>, 2025</span></li>
+		</ul>
+		<a class="more" href="{{ '/publications' | relative_url }}">See all publications</a>
+	</div>
+</div></section>
+
+<section class="band teach"><div class="wrap split">
+	<div>
+		<h2>Teaching</h2>
+		<p style="margin-top:16px">I teach undergraduate and graduate courses in sociology and in environment and sustainability.</p>
+		<div class="key"><span>Undergraduate</span><span class="g">Graduate</span></div>
+	</div>
+	<ul class="hexes">
+		<li><a href="{{ '/teaching#environment-and-society' | relative_url }}">Environment and Society<small>EVS/SOC 341</small></a></li>
+		<li><a href="{{ '/teaching#classical-theory' | relative_url }}">Classical Sociological Theory<small>SOC 349</small></a></li>
+		<li><a href="{{ '/teaching#rhythms-of-algorithms' | relative_url }}">Rhythms of Algorithms<small>Also graduate</small></a></li>
+		<li class="g"><a href="{{ '/teaching#contemporary-theory' | relative_url }}">Contemporary Sociological Theory<small>Seminar</small></a></li>
+	</ul>
+</div></section>
+
+<section class="band"><div class="wrap">
+	<div class="head"><h2>Media and public writing</h2></div>
+	<ul class="three">
+		<li><span>NPR <em>All Things Considered</em>, June 2025</span><a href="https://www.npr.org/2025/06/05/nx-s1-5405534/volunteers-are-helping-save-climate-data-which-teachers-rely-on-before-its-lost">Volunteers are helping save climate data, which teachers rely on, before it’s lost</a></li>
+		<li><span>WKBW Channel 7, November 2024</span><a href="https://www.wkbw.com/news/local-news/buffalo/this-is-a-much-bigger-infrastructural-problem-high-levels-of-lead-found-in-eastside-yards">High levels of lead found in yards on Buffalo’s East Side</a></li>
+		<li><span><em>The Conversation</em>, April 2023</span><a href="https://theconversation.com/companies-that-frack-for-oil-and-gas-can-keep-a-lot-of-information-secret-but-what-they-disclose-shows-widespread-use-of-hazardous-chemicals-193915">Companies that frack for oil and gas can keep a lot of information secret, but what they disclose shows widespread use of hazardous chemicals</a></li>
+	</ul>
+	<a class="more" style="margin-top:20px" href="{{ '/media' | relative_url }}">See all media and talks</a>
+</div></section>
+
+<section class="band comm"><div class="wrap">
+	<div class="head"><h2>Communities and committees</h2></div>
+	<ul class="three">
+		<li><b>Open Buffalo Eco Collective</b><span>Member, 2025–present</span><p>Grassroots collective coordinating environmental organizing across Buffalo neighborhoods.</p></li>
+		<li><b>Buffalo Community Fridge Network</b><span>Co-Lead, 2021–present</span><p>Mutual-aid network of community fridges providing free food access across Buffalo.</p></li>
+		<li><b>Hostel Buffalo-Niagara</b><span>Board Member, 2023–present</span><p>Nonprofit hostel supporting affordable travel and community space in Buffalo.</p></li>
+		<li><b>Rise4EJ</b><span>Advisory Committee, 2025–present</span><p>Advisory committee supporting environmental justice research and organizing partnerships.</p></li>
+		<li><b>Conservation Data Justice (CONDJUST)</b><span>Advisory Committee, 2022–present</span><p>European Research Council-funded project on data justice in conservation, based at Universitat Autònoma de Barcelona.</p></li>
+		<li><b>ASA Environmental Sociology Section</b><span>Chair, Teaching and Mentorship Committee, 2025–2027</span><p>Elected committee chair for the American Sociological Association’s Environmental Sociology Section.</p></li>
+	</ul>
+</div></section>

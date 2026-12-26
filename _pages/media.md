@@ -2,7 +2,9 @@
 title: Media
 subtitle: Interviews, public writing, and talks
 description: Media coverage, public writing, and talks by Lourdes Vera on environmental data, lead in Buffalo soil, fracking chemicals, and environmental justice.
-featured_image: /images/demo/home.jpg
+photo: splash
+photo_width: 1920
+photo_alt: "A wave breaking white over dark rocks"
 ---
 
 Journalists can reach me at [lavera@buffalo.edu](mailto:lavera@buffalo.edu) or through my [UB faculty expert page](https://www.buffalo.edu/news/experts/lourdes-vera-faculty-expert-air-and-soil-contamination.html).

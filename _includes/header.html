@@ -1,32 +1,14 @@
-<header class="header">
-
+<a class="skip" href="#main">Skip to content</a>
+<header class="top">
 	<div class="wrap">
-
-		{% if site.data.settings.header_settings.logo_image %}
-		<a href="{{ site.baseurl }}/" class="header__logo">
-			<img src="{{ site.data.settings.header_settings.logo_image | relative_url }}" class="header__logo__img">
-		</a>
-		{% else %}
-		<a href="{{ site.baseurl }}/" class="header__title">
-			{{ site.data.settings.basic_settings.site_title }}
-		</a>
-		{% endif %}
-
-		<div class="menu">
-			<div class="menu__toggle js-menu-toggle">
-				<div class="menu__toggle__icon"><span></span></div>
-			</div>
-			<div class="menu__wrap">
-				<ul class="menu__list">
-					{% for item in site.data.settings.menu_settings.menu_items %}
-					<li class="menu__list__item">
-						<a href="{{ item.url | relative_url }}" class="menu__list__item__link">{{ item.title }}</a>
-					</li>
-					{% endfor %}
-				</ul>
-			</div>
-		</div>
-
+		<a class="name" href="{{ '/' | relative_url }}">Lourdes Vera</a>
+		<button class="menu" type="button" aria-expanded="false" aria-controls="nav">Menu</button>
+		<nav id="nav" aria-label="Main">
+			<ul>
+				{% for item in site.data.settings.menu_settings.menu_items %}
+				<li><a href="{{ item.url | relative_url }}"{% if page.url == item.url %} aria-current="page"{% endif %}>{{ item.title }}</a></li>
+				{% endfor %}
+			</ul>
+		</nav>
 	</div>
-
 </header>
