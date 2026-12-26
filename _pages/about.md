@@ -6,7 +6,7 @@ description: Biography of Lourdes Vera, assistant professor of sociology and env
 featured_image: /images/demo/home.jpg
 ---
 
-Lourdes Vera is an Assistant Professor in the Department of Sociology and Criminology and the Department of Environment and Sustainability at the University at Buffalo, State University of New York. An environmental sociologist and civic scientist, Vera works with communities living near oil and gas development to monitor their air for contaminants, and with residents and community organizations in Buffalo to test soil for lead and other heavy metals.
+Lourdes Vera is an Assistant Professor in the Department of Sociology and Criminology and the Department of Environment and Sustainability at the University at Buffalo. An environmental sociologist and civic scientist, Vera works with communities living near oil and gas development to monitor their air for contaminants, and with residents and community organizations in Buffalo to test soil for lead and other heavy metals.
 
 Vera is a charter member of the [Environmental Data & Governance Initiative](https://envirodatagov.org/) (EDGI) and served on its coordinating committee from 2018 to 2025, helping to build digital tools and research infrastructure for environmental data justice. This interdisciplinary work spans environmental science, social science, and critical theory, with articles in *Science, Technology, & Human Values*, *Environmental Science & Technology*, *Nature Reviews Biodiversity*, *Information, Communication & Society*, and *Mobilization*.
 
