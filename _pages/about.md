@@ -1,32 +1,35 @@
 ---
-title: About me
-subtitle: Personal is the perfect theme for developers, designers and other creatives.
-description: Personal is the perfect theme for developers, designers and other creatives.
-featured_image: /images/demo/about.jpg
+title: About
+seo_title: About Lourdes Vera | University at Buffalo
+subtitle: Environmental sociologist and civic scientist
+description: Biography of Lourdes Vera, assistant professor of sociology and environment and sustainability at the University at Buffalo, with education, awards, and profiles.
+featured_image: /images/demo/home.jpg
 ---
 
-## Features
+Lourdes Vera is an Assistant Professor in the Department of Sociology and Criminology and the Department of Environment and Sustainability at the University at Buffalo, State University of New York. An environmental sociologist and civic scientist, Vera works with communities living near oil and gas development to monitor their air for contaminants, and with residents and community organizations in Buffalo to test soil for lead and other heavy metals.
 
-We've packed Personal full of powerful features to help showcase your work:
+Vera is a charter member of the [Environmental Data & Governance Initiative](https://envirodatagov.org/) (EDGI) and served on its coordinating committee from 2018 to 2025, helping to build digital tools and research infrastructure for environmental data justice. This interdisciplinary work spans environmental science, social science, and critical theory, with articles in *Science, Technology, & Human Values*, *Environmental Science & Technology*, *Nature Reviews Biodiversity*, *Information, Communication & Society*, and *Mobilization*.
 
-* Beautiful, minimal design
-* Large header image and single column post layout
-* Responsive – works perfectly on all devices
-* Portfolio post type
-* Blog with pagination
-* Sleek Ajax navigation and page transitions
-* Unique 'gallery' feature for image grids and carousels
-* Built-in contact form with Formspree integration
-* Full markdown support and code highlighting
-* Social media icons
-* Fast page rendering
-* Built with SEO best practices in mind
-* Customize everything – colors, spacing, fonts, sizes etc. – via a simple settings file
-* Works with GitHub Pages
-* Updated and supported by the developers
+Before graduate school, Vera taught high school science in Brooklyn, New York.
 
-## Get Personal
+## Education
 
-Personal is created and supported by [Jekyll Themes](https://jekyllthemes.io), and is available for $49.
+* PhD, Sociology, Northeastern University, 2022
+* MA, Sociology, Northeastern University, 2017
+* MA, Teaching Earth Science, CUNY Brooklyn College, 2014
+* BA, Urban Studies, Barnard College, Columbia University, 2012
 
-<a href="https://jekyllthemes.io/theme/personal-website-jekyll-theme" class="button button--large">Get This Theme</a>
+## Selected awards and fellowships
+
+* Drescher Award, SUNY/UUP, University at Buffalo, 2025
+* Robert Boguslaw Award for Technology and Humanism, ASA Environmental Sociology Section, 2021
+* Switzer Environmental Fellow, Robert and Patricia Switzer Foundation, 2019
+* Outstanding Contributions to Public Sociology Award, Northeastern University, 2018
+
+## Profiles
+
+* [University at Buffalo, Department of Sociology and Criminology](https://arts-sciences.buffalo.edu/sociology-criminology/faculty/faculty-directory/vera-lourdes.html)
+* [Google Scholar](https://scholar.google.com/citations?user=aBGLAAYAAAAJ)
+* [ORCID](https://orcid.org/0000-0002-5390-6397)
+* [ResearchGate](https://www.researchgate.net/profile/Lourdes-Vera-3)
+* [LinkedIn](https://www.linkedin.com/in/lourdesavera/)
